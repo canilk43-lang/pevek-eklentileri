@@ -48,6 +48,30 @@
         "name": "ChtbtRu"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=xhamster.com&sz=128",
+        "fileHash": "sha256-32231c8a20b62a9c6032005d06bcdecd01bd583819b5dba4d8dee71327bef9ce",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132278,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Xhamster",
+        "description": "Xhamster (xhamster.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Xhamster.cs3",
+        "name": "Xhamster"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=xnxxvideos.me&sz=128",
         "fileHash": "sha256-0d54e321b40d7eec5e5413ee22c9958ae0fdf01e3fb291070717a229972af759",
         "apiVersion": 1,
