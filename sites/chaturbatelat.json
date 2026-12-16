@@ -4,9 +4,9 @@
   "name": "Chaturbate.lat",
   "mainUrl": "https://chaturbate.lat",
   "lang": "en",
-  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live", "Music"],
+  "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 5,
+  "version": 7,
   "headers": {},
   "search": {
     "url": "{mainUrl}/wp-json/wp/v2/search?search={query}&per_page=20",
