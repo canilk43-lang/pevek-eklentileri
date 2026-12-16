@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbate.lat&sz=128",
-        "fileHash": "sha256-1fd158c41b137bc2e023e922377f07e8c573371f80663003b8acb5571a8b8c90",
+        "fileHash": "sha256-5863261b94ee8d1c0197b684ca508309538181c3b9c3f96b4a17239951d93b71",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
-        "fileSize": 132551,
+        "fileSize": 132526,
         "status": 1,
         "language": "en",
         "authors": [
@@ -12,12 +12,9 @@
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
+            "TvSeries"
         ],
-        "version": 12005,
+        "version": 12007,
         "internalName": "ChaturbateLat",
         "description": "Chaturbate.lat (chaturbate.lat) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/ChaturbateLat.cs3",
