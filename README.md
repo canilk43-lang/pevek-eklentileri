@@ -13,3 +13,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - amateur.tv — https://www.amateur.tv
 - chtbt ru — https://chaturbatesex.ru
 - Xnxx — https://www.xnxxvideos.me
+
+## Paketler
+- XYZ: amateurtv, xnxx, chtbtru
