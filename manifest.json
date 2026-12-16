@@ -49,6 +49,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "pornhub",
+      "name": "Pornhub",
+      "description": "pornhub.com — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/pornhub.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=pornhub.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "xhamster",
       "name": "Xhamster",
       "description": "xhamster.com — Pêvek ile üretildi",
