@@ -48,30 +48,6 @@
         "name": "ChtbtRu"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
-        "fileHash": "sha256-e599fe2c0375c9fa36c2c2efc8ff96df417433fd666f0e596eeddf2afbc42d34",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
-        "fileSize": 132629,
-        "status": 1,
-        "language": "ru",
-        "authors": [
-            "canilk43-lang"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
-        ],
-        "version": 12002,
-        "internalName": "PolvetpolPaket",
-        "description": "1 siteli paket: chtbt ru",
-        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/PolvetpolPaket.cs3",
-        "name": "PolvetpolPaket"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=xnxxvideos.me&sz=128",
         "fileHash": "sha256-e8f2c330937150eadeee9f58c8600901c236c9b086be1212bee9a6192afc7008",
         "apiVersion": 1,
@@ -94,5 +70,29 @@
         "description": "Xnxx (xnxxvideos.me) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Xnxx.cs3",
         "name": "Xnxx"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=amateur.tv&sz=128",
+        "fileHash": "sha256-1b0c2db017236ddcc94e3683abd7160f388e408562224dcfbf265ec80ea6e389",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 133769,
+        "status": 1,
+        "language": "mul",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "XYZPaket",
+        "description": "3 siteli paket: amateur.tv, Xnxx, chtbt ru",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/XYZPaket.cs3",
+        "name": "XYZPaket"
     }
 ]
