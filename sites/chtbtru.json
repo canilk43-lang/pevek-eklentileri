@@ -4,9 +4,9 @@
   "name": "chtbt ru",
   "mainUrl": "https://chaturbatesex.ru",
   "lang": "ru",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live", "Music"],
   "iconUrl": "",
-  "version": 1,
+  "version": 5,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/couples || {mainUrl}/gays || {mainUrl}/trans",
