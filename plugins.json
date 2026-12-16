@@ -97,10 +97,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=todtv.com.tr&sz=128",
-        "fileHash": "sha256-d1c0ee39a0309cf66d99f1f34d12f80cba2b4f14442654e5a0a64a0265045dd6",
+        "fileHash": "sha256-2f465726a6c66e10d9d7c6f6b396f623424e1192b4ac17335d80f03eb1ca6b4e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
-        "fileSize": 132500,
+        "fileSize": 132357,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -108,12 +108,9 @@
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
+            "TvSeries"
         ],
-        "version": 12005,
+        "version": 12007,
         "internalName": "Todtv",
         "description": "Todtv (todtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Todtv.cs3",
