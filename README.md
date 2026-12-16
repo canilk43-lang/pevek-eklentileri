@@ -9,9 +9,10 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
 - Chaturbate.lat — https://chaturbate.lat
 - chtbt ru — https://chaturbatesex.ru
+- Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
 
 ## Paketler
 - chtbru: chtbtru
