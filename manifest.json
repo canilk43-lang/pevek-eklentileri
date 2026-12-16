@@ -69,6 +69,28 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "todtv",
+      "name": "Todtv",
+      "description": "todtv.com.tr — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/todtv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=todtv.com.tr&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
     }
   ]
 }
