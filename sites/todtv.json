@@ -4,9 +4,9 @@
   "name": "Todtv",
   "mainUrl": "https://www.todtv.com.tr",
   "lang": "tr",
-  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live", "Music"],
+  "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 5,
+  "version": 7,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama",
@@ -43,26 +43,6 @@
     {
       "name": "Spor Paketleri",
       "url": "{mainUrl}/sinirsiz-spor",
-      "item": null
-    },
-    {
-      "name": "Eğlence Paketleri",
-      "url": "{mainUrl}/sinirsiz-eglence",
-      "item": null
-    },
-    {
-      "name": "Fırsatlar",
-      "url": "{mainUrl}/ekipmanlar",
-      "item": null
-    },
-    {
-      "name": "Film",
-      "url": "{mainUrl}/film",
-      "item": null
-    },
-    {
-      "name": "Dizi",
-      "url": "{mainUrl}/dizi",
       "item": null
     }
   ],
