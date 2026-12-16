@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live", "Music"],
   "iconUrl": "",
-  "version": 5,
+  "version": 8,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?k={query}",
