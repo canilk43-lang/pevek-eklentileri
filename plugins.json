@@ -136,5 +136,29 @@
         "description": "Todtv (todtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Todtv2.cs3",
         "name": "Todtv2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=xnxxvideos.me&sz=128",
+        "fileHash": "sha256-e8f2c330937150eadeee9f58c8600901c236c9b086be1212bee9a6192afc7008",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132111,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Xnxx",
+        "description": "Xnxx (xnxxvideos.me) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Xnxx.cs3",
+        "name": "Xnxx"
     }
 ]
