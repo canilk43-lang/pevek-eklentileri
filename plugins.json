@@ -94,5 +94,29 @@
         "description": "2 siteli paket: Hdfilmcehennemi, chtbt ru",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/PolvetpolPaket.cs3",
         "name": "PolvetpolPaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=todtv.com.tr&sz=128",
+        "fileHash": "sha256-d1c0ee39a0309cf66d99f1f34d12f80cba2b4f14442654e5a0a64a0265045dd6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132500,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Todtv",
+        "description": "Todtv (todtv.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Todtv.cs3",
+        "name": "Todtv"
     }
 ]
