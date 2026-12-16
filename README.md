@@ -9,10 +9,11 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (4)
+## Siteler (5)
 - amateur.tv — https://www.amateur.tv
 - chtbt ru — https://chaturbatesex.ru
 - Xhamster — https://xhamster.com
+- Xhworks — https://xhworks.life
 - Xnxx — https://www.xnxxvideos.me
 
 ## Paketler
