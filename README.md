@@ -11,4 +11,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 
 ## Siteler
 - **Chaturbate.lat** — https://chaturbate.lat
+- **chtbt ru** — https://chaturbatesex.ru
 
