@@ -14,4 +14,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
 
 ## Paketler
-- chtbru: chtbtru
+- polvetpol: hdfilmcehennemi, chtbtru
