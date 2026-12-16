@@ -14,3 +14,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 - **chtbt ru** — https://chaturbatesex.ru
 - **Xnxx** — https://www.xnxxvideos.me
 
+## Paketler
+- **XYZ**: amateurtv, xnxx, chtbtru
