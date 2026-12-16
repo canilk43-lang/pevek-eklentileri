@@ -2,6 +2,6 @@
   "schema": 1,
   "id": "polvetpol",
   "name": "polvetpol",
-  "sites": ["hdfilmcehennemi", "chtbtru"],
-  "version": 1
+  "sites": ["chtbtru"],
+  "version": 2
 }
