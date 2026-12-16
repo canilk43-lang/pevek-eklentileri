@@ -71,6 +71,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "xhworks",
+      "name": "Xhworks",
+      "description": "xhworks.life — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/xhworks.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=xhworks.life&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "xnxx",
       "name": "Xnxx",
       "description": "xnxxvideos.me — Pêvek ile üretildi",
