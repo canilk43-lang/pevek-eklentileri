@@ -12,3 +12,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Siteler (2)
 - Chaturbate.lat — https://chaturbate.lat
 - chtbt ru — https://chaturbatesex.ru
+
+## Paketler
+- chtbru: chtbtru
