@@ -48,6 +48,30 @@
         "name": "ChtbtRu"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=pornhub.com&sz=128",
+        "fileHash": "sha256-abfdafc1cbc4e37255178494f58df207cd24acd04232f64ba03a53ea046e2ba0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132614,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Pornhub",
+        "description": "Pornhub (pornhub.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Pornhub.cs3",
+        "name": "Pornhub"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=xhamster.com&sz=128",
         "fileHash": "sha256-32231c8a20b62a9c6032005d06bcdecd01bd583819b5dba4d8dee71327bef9ce",
         "apiVersion": 1,
