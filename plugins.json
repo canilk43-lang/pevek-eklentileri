@@ -72,6 +72,30 @@
         "name": "Xhamster"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=xhworks.life&sz=128",
+        "fileHash": "sha256-62084fa3fa789a04b096f8232ca345d58a9015bf52541b8d82b36d7adf655a8c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132243,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Xhworks",
+        "description": "Xhworks (xhworks.life) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Xhworks.cs3",
+        "name": "Xhworks"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=xnxxvideos.me&sz=128",
         "fileHash": "sha256-0d54e321b40d7eec5e5413ee22c9958ae0fdf01e3fb291070717a229972af759",
         "apiVersion": 1,
