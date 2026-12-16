@@ -1,14 +1,13 @@
 {
-  "builtAt": "2026-12-16T12:04:08.493Z",
+  "builtAt": "2026-12-16T12:12:27.657Z",
   "repo": "canilk43-lang/pevek-eklentileri",
-  "sites": 3,
+  "sites": 2,
   "bundles": 1,
   "cloudstreamModules": [
-    "ChaturbateLat",
     "ChtbtRu",
     "Hdfilmcehennemi",
     "ChtbruPaket"
   ],
-  "nuvioProviders": 3,
+  "nuvioProviders": 2,
   "errors": []
 }

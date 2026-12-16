@@ -10,7 +10,6 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/canilk43-lang/
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **Chaturbate.lat** — https://chaturbate.lat
 - **chtbt ru** — https://chaturbatesex.ru
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
 
