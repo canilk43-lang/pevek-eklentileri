@@ -22,6 +22,30 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
+        "fileHash": "sha256-ff78500de530a5be825e8c98dd4834f727caec314ae05fa44203afb8d37d4d3a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132599,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "ChtbruPaket",
+        "description": "1 siteli paket: chtbt ru",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/ChtbruPaket.cs3",
+        "name": "ChtbruPaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
         "fileHash": "sha256-f9bee13d3ff193ee72b3741d8e3750fb8b47a26cc247adc24ceb97dd6cce6e12",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
