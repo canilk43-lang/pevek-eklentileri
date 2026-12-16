@@ -13,3 +13,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 - **Chaturbate.lat** — https://chaturbate.lat
 - **chtbt ru** — https://chaturbatesex.ru
 
+## Paketler
+- **chtbru**: chtbtru
