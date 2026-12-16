@@ -1,12 +1,12 @@
 {
-  "builtAt": "2026-12-16T12:12:27.657Z",
+  "builtAt": "2026-12-16T12:12:46.200Z",
   "repo": "canilk43-lang/pevek-eklentileri",
   "sites": 2,
   "bundles": 1,
   "cloudstreamModules": [
     "ChtbtRu",
     "Hdfilmcehennemi",
-    "ChtbruPaket"
+    "PolvetpolPaket"
   ],
   "nuvioProviders": 2,
   "errors": []

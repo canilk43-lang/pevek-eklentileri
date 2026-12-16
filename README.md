@@ -14,4 +14,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 - **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
 
 ## Paketler
-- **chtbru**: chtbtru
+- **polvetpol**: hdfilmcehennemi, chtbtru
