@@ -1,0 +1,30 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.16",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "canilk43-lang",
+  "scrapers": [
+    {
+      "id": "chaturbatelat",
+      "name": "Chaturbate.lat",
+      "description": "chaturbate.lat — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/chaturbatelat.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=chaturbate.lat&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
