@@ -1,5 +1,29 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dahahizli180.live&sz=128",
+        "fileHash": "sha256-91d733ee697767d4988b634a3f7d9f77c67c7afed1a3e7742163a02e527a4d31",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132349,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "AskimDahaHizli",
+        "description": "A\u015fk\u0131m Daha H\u0131zl\u0131 \ud83d\ude18 (dahahizli180.live) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/AskimDahaHizli.cs3",
+        "name": "AskimDahaHizli"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
         "fileHash": "sha256-f9bee13d3ff193ee72b3741d8e3750fb8b47a26cc247adc24ceb97dd6cce6e12",
         "apiVersion": 1,
