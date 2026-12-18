@@ -12,6 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 ## Siteler
 - **Aloha Tube** — https://www.alohatube.com
 - **Aloha Tube** — https://www.tiava.com
+- **Camsoda** — https://www.camsoda.com
 - **chtbt ru** — https://chaturbatesex.ru
 - **Tiava** — https://booble.com
 
