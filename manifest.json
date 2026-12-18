@@ -69,6 +69,28 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "tiava",
+      "name": "Tiava",
+      "description": "booble.com — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tiava.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=booble.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
     }
   ]
 }
