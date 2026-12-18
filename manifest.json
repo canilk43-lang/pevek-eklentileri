@@ -5,20 +5,20 @@
   "author": "canilk43-lang",
   "scrapers": [
     {
-      "id": "askimdahahizli",
-      "name": "Aşkım Daha Hızlı 😘",
-      "description": "dahahizli180.live — Pêvek ile üretildi",
+      "id": "alohatube",
+      "name": "Aloha Tube",
+      "description": "alohatube.com — Pêvek ile üretildi",
       "version": "12.0.5",
       "author": "canilk43-lang",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/askimdahahizli.js",
+      "filename": "providers/alohatube.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=dahahizli180.live&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=alohatube.com&sz=128",
       "contentLanguage": [
-        "tr"
+        "en"
       ],
       "formats": [
         "m3u8",
@@ -41,28 +41,6 @@
       "logo": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
       "contentLanguage": [
         "ru"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "turkhub",
-      "name": "TürkHub",
-      "description": "turkhub9u.lat — Pêvek ile üretildi",
-      "version": "12.0.5",
-      "author": "canilk43-lang",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/turkhub.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=turkhub9u.lat&sz=128",
-      "contentLanguage": [
-        "tr"
       ],
       "formats": [
         "m3u8",
