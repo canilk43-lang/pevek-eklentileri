@@ -24,6 +24,30 @@
         "name": "AlohaTube"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tiava.com&sz=128",
+        "fileHash": "sha256-c561d066ce68ab5d63b5f88b725752bb0b607799f398109e32e65ab38b2c70d0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132841,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "AlohaTube2",
+        "description": "Aloha Tube (tiava.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/AlohaTube2.cs3",
+        "name": "AlohaTube2"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
         "fileHash": "sha256-f9bee13d3ff193ee72b3741d8e3750fb8b47a26cc247adc24ceb97dd6cce6e12",
         "apiVersion": 1,
