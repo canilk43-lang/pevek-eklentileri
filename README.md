@@ -13,6 +13,3 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Camsoda — https://www.camsoda.com
 - chtbt ru — https://chaturbatesex.ru
 - Tiava — https://booble.com
-
-## Paketler
-- XYZ: chtbtru
