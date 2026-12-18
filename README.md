@@ -12,6 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 ## Siteler
 - **Aşkım Daha Hızlı 😘** — https://dahahizli180.live
 - **chtbt ru** — https://chaturbatesex.ru
+- **TürkHub** — https://turkhub9u.lat
 
 ## Paketler
 - **XYZ**: chtbtru
