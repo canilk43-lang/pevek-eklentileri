@@ -48,6 +48,30 @@
         "name": "ChtbtRu"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=turkhub9u.lat&sz=128",
+        "fileHash": "sha256-404ea32fb82ae2399e31dbb6297ecb7f520c22c4527d3df1176437f163ec2fcb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132684,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "TurkHub",
+        "description": "T\u00fcrkHub (turkhub9u.lat) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/TurkHub.cs3",
+        "name": "TurkHub"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
         "fileHash": "sha256-8e7bededcab8d8a4277fd6108361c578429a471d22b18f3c122280ffbb598dc4",
         "apiVersion": 1,
