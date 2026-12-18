@@ -10,7 +10,8 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/canilk43-lang/
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **Camsoda** — https://www.camsoda.com
 - **chtbt ru** — https://chaturbatesex.ru
 - **Tiava** — https://booble.com
 
+## Paketler
+- **XXX**: tiava, chtbtru
