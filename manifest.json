@@ -5,50 +5,6 @@
   "author": "canilk43-lang",
   "scrapers": [
     {
-      "id": "alohatube",
-      "name": "Aloha Tube",
-      "description": "alohatube.com — Pêvek ile üretildi",
-      "version": "12.0.5",
-      "author": "canilk43-lang",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/alohatube.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=alohatube.com&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "alohatube2",
-      "name": "Aloha Tube",
-      "description": "tiava.com — Pêvek ile üretildi",
-      "version": "12.0.5",
-      "author": "canilk43-lang",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/alohatube2.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=tiava.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "camsoda",
       "name": "Camsoda",
       "description": "camsoda.com — Pêvek ile üretildi",

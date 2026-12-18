@@ -10,11 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/canilk43-lang/
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **Aloha Tube** — https://www.alohatube.com
-- **Aloha Tube** — https://www.tiava.com
 - **Camsoda** — https://www.camsoda.com
 - **chtbt ru** — https://chaturbatesex.ru
 - **Tiava** — https://booble.com
 
-## Paketler
-- **XYZ**: chtbtru
