@@ -1,5 +1,29 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=amateur.tv&sz=128",
+        "fileHash": "sha256-58991dc91e930ce95b106653142a4281510c47c1b2b2d49d51b06c4cee163304",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132522,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "AmateurTv",
+        "description": "amateur.tv (amateur.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/AmateurTv.cs3",
+        "name": "AmateurTv"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
         "fileHash": "sha256-f9bee13d3ff193ee72b3741d8e3750fb8b47a26cc247adc24ceb97dd6cce6e12",
         "apiVersion": 1,
