@@ -5,6 +5,28 @@
   "author": "canilk43-lang",
   "scrapers": [
     {
+      "id": "amateurtv",
+      "name": "amateur.tv",
+      "description": "amateur.tv — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/amateurtv.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=amateur.tv&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "chtbtru",
       "name": "chtbt ru",
       "description": "chaturbatesex.ru — Pêvek ile üretildi",
