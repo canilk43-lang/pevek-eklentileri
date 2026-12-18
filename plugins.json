@@ -1,53 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=alohatube.com&sz=128",
-        "fileHash": "sha256-a692cacc74d0ec146c7ddeb40c2c279a8d930ef654041aac872e233e37aeabff",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
-        "fileSize": 132266,
-        "status": 1,
-        "language": "en",
-        "authors": [
-            "canilk43-lang"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
-        ],
-        "version": 12005,
-        "internalName": "AlohaTube",
-        "description": "Aloha Tube (alohatube.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/AlohaTube.cs3",
-        "name": "AlohaTube"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=tiava.com&sz=128",
-        "fileHash": "sha256-c561d066ce68ab5d63b5f88b725752bb0b607799f398109e32e65ab38b2c70d0",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
-        "fileSize": 132841,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "canilk43-lang"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
-        ],
-        "version": 12005,
-        "internalName": "AlohaTube2",
-        "description": "Aloha Tube (tiava.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/AlohaTube2.cs3",
-        "name": "AlohaTube2"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=camsoda.com&sz=128",
         "fileHash": "sha256-64a81141652d6dac5ee7a3531459d8245b821629d13df33d320635ed39719b50",
         "apiVersion": 1,
@@ -118,29 +70,5 @@
         "description": "Tiava (booble.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Tiava.cs3",
         "name": "Tiava"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
-        "fileHash": "sha256-8e7bededcab8d8a4277fd6108361c578429a471d22b18f3c122280ffbb598dc4",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
-        "fileSize": 132521,
-        "status": 1,
-        "language": "ru",
-        "authors": [
-            "canilk43-lang"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
-        ],
-        "version": 12003,
-        "internalName": "XYZPaket",
-        "description": "1 siteli paket: chtbt ru",
-        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/XYZPaket.cs3",
-        "name": "XYZPaket"
     }
 ]
