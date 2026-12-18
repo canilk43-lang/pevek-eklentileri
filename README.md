@@ -10,7 +10,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler (2)
-- Aşkım Daha Hızlı 😘 — https://dahahizli180.live
+- Aloha Tube — https://www.alohatube.com
 - chtbt ru — https://chaturbatesex.ru
 
 ## Paketler

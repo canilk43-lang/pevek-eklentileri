@@ -1,29 +1,45 @@
 {
   "schema": 1,
-  "id": "askimdahahizli",
-  "name": "Aşkım Daha Hızlı 😘",
-  "mainUrl": "https://dahahizli180.live",
-  "lang": "tr",
+  "id": "alohatube",
+  "name": "Aloha Tube",
+  "mainUrl": "https://www.alohatube.com",
+  "lang": "en",
   "types": ["Movie", "TvSeries", "Anime", "Documentary", "Live", "Music"],
   "iconUrl": "",
   "version": 5,
   "headers": {},
   "search": {
-    "url": "{mainUrl}/wp-json/wp/v2/search?search={query}&per_page=20",
+    "url": "{mainUrl}/ || {mainUrl}/top/ || {mainUrl}/new/",
     "method": "GET",
     "body": null,
-    "item": "div.pevek-item",
-    "title": "a@title || a@text || @text",
+    "item": "div.th",
+    "title": "a@text || @text",
     "href": "a@href",
     "poster": null,
     "year": null,
     "headers": null
   },
-  "mainPage": [],
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/",
+      "item": null
+    },
+    {
+      "name": "Top Rated Movies",
+      "url": "{mainUrl}/top/",
+      "item": null
+    },
+    {
+      "name": "New Movies",
+      "url": "{mainUrl}/new/",
+      "item": null
+    }
+  ],
   "load": {
     "title": "h1@text || meta[property=og:title]@content || title@text",
-    "poster": "meta[property=og:image]@content",
-    "plot": "meta[property=og:description]@content",
+    "poster": null,
+    "plot": "meta[property=og:description]@content || meta[name=description]@content",
     "year": null,
     "tags": null,
     "episodes": null,
