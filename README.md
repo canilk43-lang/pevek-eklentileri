@@ -9,9 +9,10 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
 - Aşkım Daha Hızlı 😘 — https://dahahizli180.live
 - chtbt ru — https://chaturbatesex.ru
+- TürkHub — https://turkhub9u.lat
 
 ## Paketler
 - XYZ: chtbtru
