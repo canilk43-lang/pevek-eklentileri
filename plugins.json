@@ -1,12 +1,12 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dahahizli180.live&sz=128",
-        "fileHash": "sha256-91d733ee697767d4988b634a3f7d9f77c67c7afed1a3e7742163a02e527a4d31",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=alohatube.com&sz=128",
+        "fileHash": "sha256-a692cacc74d0ec146c7ddeb40c2c279a8d930ef654041aac872e233e37aeabff",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
-        "fileSize": 132349,
+        "fileSize": 132266,
         "status": 1,
-        "language": "tr",
+        "language": "en",
         "authors": [
             "canilk43-lang"
         ],
@@ -18,10 +18,10 @@
             "Live"
         ],
         "version": 12005,
-        "internalName": "AskimDahaHizli",
-        "description": "A\u015fk\u0131m Daha H\u0131zl\u0131 \ud83d\ude18 (dahahizli180.live) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/AskimDahaHizli.cs3",
-        "name": "AskimDahaHizli"
+        "internalName": "AlohaTube",
+        "description": "Aloha Tube (alohatube.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/AlohaTube.cs3",
+        "name": "AlohaTube"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
@@ -46,30 +46,6 @@
         "description": "chtbt ru (chaturbatesex.ru) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/ChtbtRu.cs3",
         "name": "ChtbtRu"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=turkhub9u.lat&sz=128",
-        "fileHash": "sha256-404ea32fb82ae2399e31dbb6297ecb7f520c22c4527d3df1176437f163ec2fcb",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
-        "fileSize": 132684,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "canilk43-lang"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
-        ],
-        "version": 12005,
-        "internalName": "TurkHub",
-        "description": "T\u00fcrkHub (turkhub9u.lat) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/TurkHub.cs3",
-        "name": "TurkHub"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
