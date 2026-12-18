@@ -9,7 +9,9 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (3)
-- Camsoda — https://www.camsoda.com
+## Siteler (2)
 - chtbt ru — https://chaturbatesex.ru
 - Tiava — https://booble.com
+
+## Paketler
+- XXX: tiava, chtbtru
