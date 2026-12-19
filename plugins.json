@@ -120,6 +120,30 @@
         "name": "TurkifsaBlog2"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=camwhores.tv&sz=128",
+        "fileHash": "sha256-31e81b1a743d4607b64cb86fb34c35f6670c21780fd77a984a921deef55f5f43",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132572,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Turkifsahane",
+        "description": "T\u00fcrkif\u015fahane (camwhores.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Turkifsahane.cs3",
+        "name": "Turkifsahane"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=yaramica.net&sz=128",
         "fileHash": "sha256-cb2d683f9dd7e4abfce0fd78bf8280e42b7d04dc4fa39e1ea3c6e93fa3fc6e55",
         "apiVersion": 1,
