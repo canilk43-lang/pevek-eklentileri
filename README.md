@@ -9,12 +9,13 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (8)
+## Siteler (9)
 - amateur.tv — https://www.amateur.tv
 - chtbt ru — https://chaturbatesex.ru
 - Tiava — https://booble.com
 - Turkifsa.blog — https://turkifsa.blog
 - Turkifsa.blog — https://turkifsahane.com
+- Türkifşahane — https://www.camwhores.tv
 - xnovix — https://yaramica.net
 - Yaramica — https://yaramica.net
 - Yaramica — https://www.porntrex.com
