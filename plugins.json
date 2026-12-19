@@ -48,6 +48,30 @@
         "name": "ChtbtRu"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=pdcams.com&sz=128",
+        "fileHash": "sha256-ac64187bc98e8a51cfbae5e818104210cb66cc240720acd546667259b92ab508",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132614,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "PDCams",
+        "description": "PDCams (pdcams.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/PDCams.cs3",
+        "name": "PDCams"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=booble.com&sz=128",
         "fileHash": "sha256-4522e2ee2031ed72b62c296d0b3495764603e744893e4571ba5d4a4b75cff034",
         "apiVersion": 1,
