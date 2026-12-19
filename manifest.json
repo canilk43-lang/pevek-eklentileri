@@ -91,6 +91,28 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "yaramica",
+      "name": "Yaramica",
+      "description": "yaramica.net — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/yaramica.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=yaramica.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
     }
   ]
 }
