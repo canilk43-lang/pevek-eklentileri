@@ -72,6 +72,30 @@
         "name": "Tiava"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=turkifsa.blog&sz=128",
+        "fileHash": "sha256-ecae96899831ea65e4f8f7d89c2d1258dbb3ee4a6aabc031b236d89adf837bb0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132452,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "TurkifsaBlog",
+        "description": "Turkifsa.blog (turkifsa.blog) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/TurkifsaBlog.cs3",
+        "name": "TurkifsaBlog"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=yaramica.net&sz=128",
         "fileHash": "sha256-cb2d683f9dd7e4abfce0fd78bf8280e42b7d04dc4fa39e1ea3c6e93fa3fc6e55",
         "apiVersion": 1,
