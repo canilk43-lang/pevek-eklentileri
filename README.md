@@ -15,6 +15,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 - **Tiava** — https://booble.com
 - **Turkifsa.blog** — https://turkifsa.blog
 - **Turkifsa.blog** — https://turkifsahane.com
+- **Türkifşahane** — https://www.camwhores.tv
 - **xnovix** — https://yaramica.net
 - **Yaramica** — https://yaramica.net
 - **Yaramica** — https://www.porntrex.com
