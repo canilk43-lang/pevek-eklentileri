@@ -1,6 +1,6 @@
 {
   "name": "Pêvek Eklentilerim",
-  "version": "2026.12.18",
+  "version": "2026.12.19",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
   "author": "canilk43-lang",
   "scrapers": [
@@ -63,6 +63,28 @@
       "logo": "https://www.google.com/s2/favicons?domain=booble.com&sz=128",
       "contentLanguage": [
         "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "xnovix",
+      "name": "xnovix",
+      "description": "yaramica.net — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/xnovix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=yaramica.net&sz=128",
+      "contentLanguage": [
+        "tr"
       ],
       "formats": [
         "m3u8",
