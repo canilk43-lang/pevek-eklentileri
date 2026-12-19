@@ -24,6 +24,30 @@
         "name": "AmateurTv"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=camster.com&sz=128",
+        "fileHash": "sha256-4cf55c8e5378f4a7edc2c3309ab41a79d60e94cd0c9ed7d4ada9749116bc2506",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132479,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Camster",
+        "description": "Camster (camster.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Camster.cs3",
+        "name": "Camster"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
         "fileHash": "sha256-f9bee13d3ff193ee72b3741d8e3750fb8b47a26cc247adc24ceb97dd6cce6e12",
         "apiVersion": 1,
