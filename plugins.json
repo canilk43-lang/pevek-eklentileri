@@ -139,5 +139,29 @@
         "description": "Yaramica (yaramica.net) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Yaramica.cs3",
         "name": "Yaramica"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=porntrex.com&sz=128",
+        "fileHash": "sha256-a75176cc829ab808769ffb846e5b6fad5875650a229bf44de027f363233831f5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132807,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Yaramica2",
+        "description": "Yaramica (porntrex.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Yaramica2.cs3",
+        "name": "Yaramica2"
     }
 ]
