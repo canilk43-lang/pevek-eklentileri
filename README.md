@@ -9,12 +9,13 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (5)
+## Siteler (6)
 - amateur.tv — https://www.amateur.tv
 - chtbt ru — https://chaturbatesex.ru
 - Tiava — https://booble.com
 - xnovix — https://yaramica.net
 - Yaramica — https://yaramica.net
+- Yaramica — https://www.porntrex.com
 
 ## Paketler
 - XXX: tiava, chtbtru
