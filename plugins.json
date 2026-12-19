@@ -72,6 +72,27 @@
         "name": "Tiava"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=yaramica.net&sz=128",
+        "fileHash": "sha256-cb2d683f9dd7e4abfce0fd78bf8280e42b7d04dc4fa39e1ea3c6e93fa3fc6e55",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132225,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Xnovix",
+        "description": "xnovix (yaramica.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Xnovix.cs3",
+        "name": "Xnovix"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=booble.com&sz=128",
         "fileHash": "sha256-30d0d49589f0debc059a0f79464c71acd2c6e2a87900742299318ac7d2445d17",
         "apiVersion": 1,
@@ -94,5 +115,29 @@
         "description": "2 siteli paket: Tiava, chtbt ru",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/XXXPaket.cs3",
         "name": "XXXPaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=yaramica.net&sz=128",
+        "fileHash": "sha256-2fdc5b7f63f269963a6dcf0178e2bb8d1bd08b5df98bd6f5dd73340ca0c440ee",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132324,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Yaramica",
+        "description": "Yaramica (yaramica.net) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Yaramica.cs3",
+        "name": "Yaramica"
     }
 ]
