@@ -48,6 +48,30 @@
         "name": "Camster"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=camwhores.tv&sz=128",
+        "fileHash": "sha256-f7965ab312d6dfa304a0964e7a87d5af79041d519f1a8a09494aa45025b0cb4d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132596,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "CamWhores",
+        "description": "CamWhores (camwhores.tv) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/CamWhores.cs3",
+        "name": "CamWhores"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbatesex.ru&sz=128",
         "fileHash": "sha256-f9bee13d3ff193ee72b3741d8e3750fb8b47a26cc247adc24ceb97dd6cce6e12",
         "apiVersion": 1,
