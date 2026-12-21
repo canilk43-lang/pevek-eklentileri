@@ -96,6 +96,30 @@
         "name": "PDCams"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=chaturbat-free.ru&sz=128",
+        "fileHash": "sha256-15fb0179a13218eeb9b63461338533b73f82773255a12f79fa443f433b630d3e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132589,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "RuChtb",
+        "description": "ru.chtb (chaturbat-free.ru) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/RuChtb.cs3",
+        "name": "RuChtb"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=booble.com&sz=128",
         "fileHash": "sha256-4522e2ee2031ed72b62c296d0b3495764603e744893e4571ba5d4a4b75cff034",
         "apiVersion": 1,
