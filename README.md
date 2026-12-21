@@ -27,6 +27,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 - **xnovix** — https://yaramica.net
 - **Yaramica** — https://yaramica.net
 - **Yaramica** — https://www.porntrex.com
+- **Yescams** — https://uncams.com
 
 ## Paketler
 - **XXX**: tiava, chtbtru

@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-21T12:17:48.568Z",
+  "builtAt": "2026-12-21T12:21:10.140Z",
   "repo": "canilk43-lang/pevek-eklentileri",
-  "sites": 17,
+  "sites": 18,
   "bundles": 1,
   "cloudstreamModules": [
     "AmateurTv",
@@ -21,8 +21,9 @@
     "Xnovix",
     "Yaramica",
     "Yaramica2",
+    "Yescams",
     "XXXPaket"
   ],
-  "nuvioProviders": 17,
+  "nuvioProviders": 18,
   "errors": []
 }
