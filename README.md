@@ -9,9 +9,10 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (14)
+## Siteler (15)
 - amateur.tv — https://www.amateur.tv
 - Camster — https://www.camster.com
+- CamWhores — https://www.camwhores.tv
 - chtbt ru — https://chaturbatesex.ru
 - PDCams — https://pdcams.com
 - ru.chtb — https://chaturbat-free.ru
