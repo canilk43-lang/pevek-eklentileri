@@ -14,6 +14,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 - **Camster** — https://www.camster.com
 - **chtbt ru** — https://chaturbatesex.ru
 - **PDCams** — https://pdcams.com
+- **ru.chtb** — https://chaturbat-free.ru
 - **Tiava** — https://booble.com
 - **Turkifsa.blog** — https://turkifsa.blog
 - **Turkifsa.blog** — https://turkifsahane.com

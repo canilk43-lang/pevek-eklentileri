@@ -1,6 +1,6 @@
 {
   "name": "Pêvek Eklentilerim",
-  "version": "2026.12.19",
+  "version": "2026.12.21",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
   "author": "canilk43-lang",
   "scrapers": [
@@ -85,6 +85,28 @@
       "logo": "https://www.google.com/s2/favicons?domain=pdcams.com&sz=128",
       "contentLanguage": [
         "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "ruchtb",
+      "name": "ru.chtb",
+      "description": "chaturbat-free.ru — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/ruchtb.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=chaturbat-free.ru&sz=128",
+      "contentLanguage": [
+        "ru"
       ],
       "formats": [
         "m3u8",
