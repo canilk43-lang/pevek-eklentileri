@@ -17,6 +17,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 - **ru.chtb** — https://chaturbat-free.ru
 - **Tiava** — https://booble.com
 - **TürkHub** — https://turkhub9m.lat
+- **TürkHub** — https://colliderporn.com
 - **Turkifsa.blog** — https://turkifsa.blog
 - **Turkifsa.blog** — https://turkifsahane.com
 - **Türkifşahane** — https://www.camwhores.tv
