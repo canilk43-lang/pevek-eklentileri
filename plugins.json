@@ -144,6 +144,30 @@
         "name": "Tiava"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=turkhub9m.lat&sz=128",
+        "fileHash": "sha256-8b2c1087b9421576a68ad7316f2a955021373f7126a2118b695f2b2f0179613f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132685,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "TurkHub",
+        "description": "T\u00fcrkHub (turkhub9m.lat) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/TurkHub.cs3",
+        "name": "TurkHub"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=turkifsa.blog&sz=128",
         "fileHash": "sha256-ecae96899831ea65e4f8f7d89c2d1258dbb3ee4a6aabc031b236d89adf837bb0",
         "apiVersion": 1,
