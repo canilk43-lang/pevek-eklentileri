@@ -120,6 +120,30 @@
         "name": "NudeLive"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=yescams.com&sz=128",
+        "fileHash": "sha256-f436e7aa8b746ccb9f18965a80fca3eeecce03eca1af0ad9d60621461396e65a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132238,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "NudeLive2",
+        "description": "NudeLive (yescams.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/NudeLive2.cs3",
+        "name": "NudeLive2"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=pdcams.com&sz=128",
         "fileHash": "sha256-ac64187bc98e8a51cfbae5e818104210cb66cc240720acd546667259b92ab508",
         "apiVersion": 1,
