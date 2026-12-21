@@ -12,6 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 ## Siteler
 - **amateur.tv** — https://www.amateur.tv
 - **Camster** — https://www.camster.com
+- **CamWhores** — https://www.camwhores.tv
 - **chtbt ru** — https://chaturbatesex.ru
 - **PDCams** — https://pdcams.com
 - **ru.chtb** — https://chaturbat-free.ru
