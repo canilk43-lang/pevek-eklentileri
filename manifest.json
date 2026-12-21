@@ -137,6 +137,28 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "turkhub",
+      "name": "TürkHub",
+      "description": "turkhub9m.lat — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "canilk43-lang",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/turkhub.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=turkhub9m.lat&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "turkifsablog",
       "name": "Turkifsa.blog",
       "description": "turkifsa.blog — Pêvek ile üretildi",
