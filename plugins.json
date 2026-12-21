@@ -168,6 +168,27 @@
         "name": "TurkHub"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=colliderporn.com&sz=128",
+        "fileHash": "sha256-6508ca07bce7243be1f1562ee401724be17ff529ca833d829d4b92369f516004",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132183,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "TurkHub2",
+        "description": "T\u00fcrkHub (colliderporn.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/TurkHub2.cs3",
+        "name": "TurkHub2"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=turkifsa.blog&sz=128",
         "fileHash": "sha256-ecae96899831ea65e4f8f7d89c2d1258dbb3ee4a6aabc031b236d89adf837bb0",
         "apiVersion": 1,
