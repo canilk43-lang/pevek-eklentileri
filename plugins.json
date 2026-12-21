@@ -424,5 +424,29 @@
         "description": "Yaramica (porntrex.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Yaramica2.cs3",
         "name": "Yaramica2"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=uncams.com&sz=128",
+        "fileHash": "sha256-b6398015ed7921a6accc3216f0d083ba4ca19d7b5c0c52a6f7fb8cd96267a580",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/pevek-eklentileri",
+        "fileSize": 132594,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "canilk43-lang"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "Yescams",
+        "description": "Yescams (uncams.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/pevek-eklentileri/builds/Yescams.cs3",
+        "name": "Yescams"
     }
 ]
